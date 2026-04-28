@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/*.php",
+      "use": "vercel-php@0.7.3"
+    }
+  ],
+  "routes": [
+    { "src": "/api/calendar", "dest": "/api/calendar.php" },
+    { "src": "/api/login", "dest": "/api/login.php" },
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}

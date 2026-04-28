@@ -1,0 +1,156 @@
+/* ===== GLOBAL ===== */
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* HEADER */
+.header{
+    background:#1f2d3d;
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* NAV */
+.nav{
+    background:#273849;
+    text-align:center;
+    padding:12px;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.nav a:hover{
+    color:#00c3ff;
+}
+
+/* CONTENT */
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    animation: fadeIn 0.4s ease-in;
+}
+
+/* FORM */
+form{
+    text-align:center;
+}
+
+input{
+    width:280px;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+input[type="submit"]{
+    background:#1f2d3d;
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+    background:#273849;
+}
+
+/* TABLE (General) */
+table{
+    width:100%;
+    border-collapse:collapse;
+    text-align:center;
+}
+
+th{
+    background:#1f2d3d;
+    color:white;
+    padding:10px;
+}
+
+td{
+    padding:8px;
+    border:1px solid #ddd;
+}
+
+/* ===== CALENDAR ===== */
+
+.calendar-wrapper{
+    margin-top:30px;
+    text-align:center;
+}
+
+.calendar-title{
+    margin-bottom:20px;
+    font-weight:600;
+    color:#1f2d3d;
+}
+
+.calendar-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.calendar-table th{
+    background:#273849;
+    color:white;
+    padding:12px;
+}
+
+.calendar-table td{
+    padding:14px;
+    border:1px solid #eee;
+    transition:0.2s;
+    cursor:pointer;
+}
+
+.calendar-table td:hover{
+    background:#f0f8ff;
+}
+
+.today{
+    background:#00c3ff;
+    color:white;
+    font-weight:bold;
+    border-radius:6px;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#1f2d3d;
+    color:white;
+    margin-top:40px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    .nav a{
+        display:block;
+        margin:8px 0;
+    }
+}
